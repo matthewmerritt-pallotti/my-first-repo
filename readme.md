@@ -7,3 +7,5 @@ I have added changes to my repository that you do not have.
 This is another line.
 
 # This is good
+
+This is a line written by Mr. Merritt.
